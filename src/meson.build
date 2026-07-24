@@ -72,6 +72,7 @@ source_file = [
     'SceneBlending.cpp',
     'SceneTransform.cpp',
     'Shapes.cpp',
+    'Slider.cpp',
     'SmartRender.cpp',
     'Stroke.cpp',
     'StrokeLine.cpp',
